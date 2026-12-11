@@ -62,9 +62,9 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gomez5sh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Emmanuel's GitHub stats" />
+  <img src="./profile/stats.svg" alt="Emmanuel's GitHub stats" />
   <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomez5sh&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top Languages" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
 
 ---
